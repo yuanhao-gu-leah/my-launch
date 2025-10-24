@@ -1,0 +1,80 @@
+/* === NAVBAR (MINDWAVE 主题紫风格) === */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #A91079;  /* 主题紫 */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* 左右分布 */
+  height: 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 品牌名（左侧） */
+.brand {
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 800;
+  letter-spacing: .5px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* 链接区域（右侧） */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+/* 普通链接 */
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity .2s ease, text-shadow .2s ease;
+  opacity: .95;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  text-shadow: 0 0 6px rgba(255,255,255,.4); /* 微光效果 */
+}
+
+/* 联系我们按钮 */
+.btn-outline.btn-small {
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background .2s ease;
+}
+
+.btn-outline.btn-small:hover {
+  background: rgba(255,255,255,.15);
+}
+
+/* 小屏（可选） */
+@media (max-width: 720px) {
+  .nav-inner {
+    flex-direction: column;
+  }
+  .nav-links {
+    margin-top: 12px;
+  }
+}
+
+
+@media (max-width: 820px){
+  .nav-links{ display:none !important; }
+  .nav-toggle{ display:none !important; } /* 也不显示按钮 */
+}
+

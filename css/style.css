@@ -1,0 +1,175 @@
+/* Google Fonts：与课程一致 */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* 组件文件 */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/cards.css");
+@import url("components/container.css");
+@import url("components/navbar.css");
+
+/* 基础设定（colors / typography / container） */
+:root{
+  --text: #2A2A2A;
+  --muted: #666A73;
+
+  /* Brand */
+  --brand:   #A91079; /* 主色 */
+  --brand-2: #570A57; /* 深一点 */
+  --brand-3: #F806CC; /* 亮一点/hover */
+
+  --bg: #FFFFFF;
+  --radius: 10px;
+  --shadow: 0 10px 24px rgba(0,0,0,.08);
+  --shadow-2: 0 16px 36px rgba(169,16,121,.22); /* 品牌色光晕 */
+}
+
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: var(--text);
+  background: var(--bg);
+  margin: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  margin: 0;
+}
+
+a { text-decoration: none; }
+
+/* helpers */
+.text-center { text-align: center; }
+.section-narrow { max-width: 760px; margin: 48px auto; }
+
+/* 副按钮：与主按钮配套 */
+.btn-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+  border: 2px solid var(--brand);
+  color: var(--brand);
+  transition: background .2s ease, color .2s ease;
+  margin-left: 12px;
+}
+.btn-outline:hover {
+  color: var(--brand-3);        /* 亮紫字 */
+  border-color: var(--brand-3); /* 边框也亮一点，整体统一 */
+}
+
+
+/* Founder’s note */
+.founder-note h2 { margin: 14px 0 8px; color: #2E0249; font-weight: 800; }
+.founder-note .lead { max-width: 720px; margin: 8px auto 14px; color: #4d4d4d; }
+
+/* 3 features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+.feature {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 24px rgba(0,0,0,.06);
+  padding: 24px;
+  text-align: center;
+}
+.feature i { font-size: 28px; color: var(--brand); margin-bottom: 8px; display:block; }
+.feature h3 { font-size: 18px; margin: 8px 0 6px; }
+.feature p  { margin: 0; color: #555; }
+
+/* Testimonial with avatar (并排) */
+.avatar-lg { width: 140px; height: 140px; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 12px 28px rgba(0,0,0,.12); }
+.testimonial-with-avatar {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+.testimonial-with-avatar blockquote {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #2E0249;
+  margin: 0 0 8px 0;
+}
+.testimonial-with-avatar .client { color: #666; margin: 0 0 12px; }
+
+/* 小屏自适应 */
+@media (max-width: 800px) {
+  .features { grid-template-columns: 1fr; }
+  .btn-outline { margin: 12px 0 0; }
+  .testimonial-with-avatar { grid-template-columns: 1fr; text-align: center; }
+}
+
+/* ===== Section overall spacing adjustments ===== */
+
+/* 所有 section 通用留白，让 Why / What / Studios 更分明 */
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* 居中窄版段落，稍微拉开上下距离 */
+.section-narrow {
+  margin: 64px auto;  /* 原来是 48px，可根据需要调大或调小 */
+}
+
+/* 卡片（Our Studios）上下间距 */
+.cards {
+  margin-top: 48px;   /* 标题与卡片之间的距离 */
+  margin-bottom: 80px; /* 卡片底部留白 */
+}
+
+/* 小屏幕时缩短一些，保持平衡 */
+@media (max-width: 720px) {
+  section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .section-narrow {
+    margin: 40px auto;
+  }
+  .cards {
+    margin-top: 32px;
+    margin-bottom: 48px;
+  }
+}
+
+
+
+/* 响应式优化 testimonial 区块 */
+@media (max-width: 900px) {
+  .testimonial-with-avatar {
+    grid-template-columns: 1fr;       /* 头像和文字上下排列 */
+    text-align: center;               /* 文字居中 */
+    justify-items: center;            /* ✅ 头像居中对齐 */
+  }
+
+  .testimonial-with-avatar img {
+    margin-bottom: 16px;              /* 头像和文字之间的间距 */
+  }
+
+  .testimonial-with-avatar blockquote {
+    font-size: 18px;                  /* 小屏字体略小一点 */
+    max-width: 90%;
+  }
+
+  .testimonial-with-avatar .client {
+    font-size: 16px;
+  }
+}
+
+

@@ -1,0 +1,30 @@
+.banner {
+  /* 透明渐变覆盖在图上：提升可读性 */
+  background-image:
+    linear-gradient(-225deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.55) 45%),
+    url(../../images/background.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;  /* 垂直留白 */
+  color: white;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.banner h2 {
+  font-size: 24px;
+  font-weight: 300;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+
+.banner .btn-primary {
+  font-size: 18px;
+  padding: 14px 36px;
+}

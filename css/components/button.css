@@ -1,0 +1,23 @@
+/* Primary Button：MINDWAVE 色调 */
+.btn-primary {
+  display: inline-block;
+  background: #A91079;           /* 主色调 */
+  color: #fff;                   /* 白字 */
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 16px rgba(169, 16, 121, 0.3); /* 带点柔光 */
+}
+
+.btn-primary:hover {
+  background: #F806CC;           /* hover 时更亮的粉紫 */
+  box-shadow: 0 10px 26px rgba(248, 6, 204, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid #570A57;    /* 聚焦时深紫描边 */
+  outline-offset: 3px;
+}

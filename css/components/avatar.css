@@ -1,0 +1,10 @@
+/* Avatar：圆形头像，可复用 */
+.avatar {
+  display: inline-block;
+  width: 120px;   /* 可在 HTML 覆盖 */
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(0,0,0,0.08);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
